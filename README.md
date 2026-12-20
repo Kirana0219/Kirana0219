@@ -5,7 +5,6 @@
 
 <br/>
 <br/>
-<br/>
 
 <img src="https://img.shields.io/badge/Education-ITB%20STIKOM%20Bali-a855f7?style=flat-square&labelColor=1a1326" alt="Education"/>
 <img src="https://img.shields.io/badge/Focus-UI%2FUX%20%26%20Data%20Analytics-c084fc?style=flat-square&labelColor=1a1326" alt="Focus"/>
