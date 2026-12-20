@@ -27,7 +27,8 @@
 
 <img src="h-about.svg" alt="About Me" width="100%"/>
 
-Holla!, I'm **Putri Kirana** — an **Information Technology student at ITB STIKOM Bali** in Denpasar, and an **aspiring UI/UX Designer & Data Analyst**.
+Holla!, I'm **Putri Kirana** 
+I'm an **Information Technology student at ITB STIKOM Bali** in Denpasar, and an **aspiring UI/UX Designer & Data Analyst**.
 
 I enjoy exploring how technology, design, and data can work together to solve real-world problems. I believe that great digital products are built not only through creativity but also through understanding user needs, analyzing information, and developing meaningful solutions. I'm passionate about designing intuitive user experiences, developing practical digital solutions, and leveraging data analysis to uncover insights that inform better decisions and improve product experiences.
 
