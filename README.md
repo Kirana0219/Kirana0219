@@ -38,7 +38,7 @@ I enjoy exploring how technology, design, and data can work together to solve re
 name: Ni Nyoman Putri Kirana
 location: Denpasar, Bali 🌴
 status: 🎯 Focusing
-learning: [UI/UX Research, Power BI, SQL, Flutter]
+learning: [UI/UX, Data Analyst, Research]
 languages: Indonesian (Native) · English (Intermediate)
 ```
 
