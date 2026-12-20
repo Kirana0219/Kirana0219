@@ -176,6 +176,6 @@ Open for collaboration, internships, and learning together! 💜
 
 <br/>
 
-<img src="footer.svg" alt="Thanks for visiting! Made with love in Bali" width="100%"/>
+<img src="footer.svg" alt="Thanks for visiting! Made with love Kirana" width="100%"/>
 
 </div>
