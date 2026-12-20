@@ -116,9 +116,6 @@ languages: Indonesian (Native) · English (Intermediate)
 <img src="https://streak-stats.demolab.com?user=Kirana0219&border_radius=12&background=130d22&ring=a855f7&fire=f0abfc&currStreakLabel=f0abfc&sideLabels=e9d5ff&currStreakNum=e9d5ff&sideNums=c084fc&dates=a78bfa&stroke=4c3485&date_format=j%20M%5B%20Y%5D" alt="Streak Stats"/>
 
 <br/>
-
-<img src="https://kirana0219.vercel.app/graph?username=Kirana0219&bg_color=130d22&color=e9d5ff&line=a855f7&point=f0abfc&area=true&area_color=a855f7&hide_border=true&radius=12&custom_title=Contribution%20Graph" alt="Contribution Graph" width="100%"/>
-
 <br/>
 
 <a href="https://github.com/Kirana0219?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="72" alt="Pull Shark x2"/></a>
