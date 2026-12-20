@@ -117,6 +117,8 @@ languages: Indonesian (Native) · English (Intermediate)
 
 <br/>
 
+<img src="https://kirana0219.vercel.app/graph?username=Kirana0219&bg_color=130d22&color=e9d5ff&line=a855f7&point=f0abfc&area=true&area_color=a855f7&hide_border=true&radius=12&custom_title=Contribution%20Graph" alt="Contribution Graph" width="100%"/>
+
 <br/>
 
 <a href="https://github.com/Kirana0219?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="72" alt="Pull Shark x2"/></a>
