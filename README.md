@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img src="assets/banner.svg" alt="Putri Kirana — UI/UX Designer & Data Analyst" width="100%"/>
+<img src="banner.svg" alt="Putri Kirana — UI/UX Designer & Data Analyst" width="100%"/>
 
 <br/>
 
@@ -18,11 +19,11 @@
 
 <br/><br/>
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="divider.svg" alt="" width="100%"/>
 
 </div>
 
-<img src="assets/h-about.svg" alt="About Me" width="100%"/>
+<img src="h-about.svg" alt="About Me" width="100%"/>
 
 Hi, I'm **Putri Kirana** — an **Information Technology student at ITB STIKOM Bali** in Denpasar, and an **aspiring UI/UX Designer & Data Analyst**.
 
@@ -38,7 +39,7 @@ learning: [UI/UX Research, Power BI, SQL, Flutter]
 languages: Indonesian (Native) · English (Intermediate)
 ```
 
-<img src="assets/h-tech.svg" alt="Tech Stack" width="100%"/>
+<img src="h-tech.svg" alt="Tech Stack" width="100%"/>
 
 **Languages & Markup**
 
@@ -84,28 +85,29 @@ languages: Indonesian (Native) · English (Intermediate)
 
 </details>
 
-<img src="assets/h-projects.svg" alt="Featured Projects" width="100%"/>
+<img src="h-projects.svg" alt="Featured Projects" width="100%"/>
 
 <div align="center">
 
-<a href="https://github.com/Kirana0219/PPB2026_Kelompok02_Kiyutbin"><img src="assets/project-1.svg" width="400" alt="Kiyutbin"/></a>
-<a href="https://github.com/Kirana0219/venmart"><img src="assets/project-2.svg" width="400" alt="Venmart"/></a>
+<a href="https://github.com/Kirana0219/PPB2026_Kelompok02_Kiyutbin"><img src="project-1.svg" width="400" alt="Kiyutbin"/></a>
+<a href="https://github.com/Kirana0219/venmart"><img src="project-2.svg" width="400" alt="Venmart"/></a>
 
-<a href="https://github.com/Kirana0219/rn-cat-cafe"><img src="assets/project-3.svg" width="400" alt="Cat Cafe"/></a>
-<a href="https://github.com/Kirana0219/Kiyuti-Bookstore-Project-UAS"><img src="assets/project-4.svg" width="400" alt="Kiyuti Bookstore"/></a>
+<a href="https://github.com/Kirana0219/rn-cat-cafe"><img src="project-3.svg" width="400" alt="Cat Cafe"/></a>
+<a href="https://github.com/Kirana0219/Kiyuti-Bookstore-Project-UAS"><img src="project-4.svg" width="400" alt="Kiyuti Bookstore"/></a>
 
-<a href="https://github.com/Kirana0219/creativa-web"><img src="assets/project-5.svg" width="400" alt="Creativa Web"/></a>
-<a href="https://github.com/Kirana0219/140_TO-DO-LIST"><img src="assets/project-6.svg" width="400" alt="To-Do List"/></a>
+<a href="https://github.com/Kirana0219/creativa-web"><img src="project-5.svg" width="400" alt="Creativa Web"/></a>
+<a href="https://github.com/Kirana0219/140_TO-DO-LIST"><img src="project-6.svg" width="400" alt="To-Do List"/></a>
 
 <sub>Most of these are academic coursework projects.</sub>
 
 </div>
 
-<img src="assets/h-stats.svg" alt="GitHub Stats" width="100%"/>
+<img src="h-stats.svg" alt="GitHub Stats" width="100%"/>
 
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=Kirana0219&show_icons=true&include_all_commits=true&count_private=true&border_radius=12&bg_color=130d22&title_color=f0abfc&text_color=e9d5ff&icon_color=c084fc&ring_color=a855f7&border_color=4c3485&custom_title=Kirana's%20GitHub%20Stats" alt="GitHub Stats"/>
+
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kirana0219&layout=compact&langs_count=8&border_radius=12&bg_color=130d22&title_color=f0abfc&text_color=e9d5ff&border_color=4c3485&custom_title=Most%20Used%20Languages" alt="Top Languages"/>
 
 <img src="https://streak-stats.demolab.com?user=Kirana0219&border_radius=12&background=130d22&ring=a855f7&fire=f0abfc&currStreakLabel=f0abfc&sideLabels=e9d5ff&currStreakNum=e9d5ff&sideNums=c084fc&dates=a78bfa&stroke=4c3485&date_format=j%20M%5B%20Y%5D" alt="Streak Stats"/>
@@ -124,7 +126,7 @@ languages: Indonesian (Native) · English (Intermediate)
 
 </div>
 
-<img src="assets/h-awards.svg" alt="Achievements" width="100%"/>
+<img src="h-awards.svg" alt="Achievements" width="100%"/>
 
 <details>
 <summary>🏅 <b>Competition awards (7)</b></summary>
@@ -155,7 +157,7 @@ languages: Indonesian (Native) · English (Intermediate)
 
 </details>
 
-<img src="assets/h-connect.svg" alt="Let's Connect" width="100%"/>
+<img src="h-connect.svg" alt="Let's Connect" width="100%"/>
 
 <div align="center">
 
@@ -166,14 +168,14 @@ Open for collaboration, internships, and learning together! 💜
 
 <br/><br/>
 
-
 ## 🐍 My GitHub Contributions
 
 ![GitHub Snake Light](https://raw.githubusercontent.com/Kirana0219/Kirana0219/output/github-snake.svg#gh-light-mode-only)
 
 ![GitHub Snake Dark](https://raw.githubusercontent.com/Kirana0219/Kirana0219/output/github-snake-dark.svg#gh-dark-mode-only)
 
+<br/>
 
-<img src="assets/footer.svg" alt="Thanks for visiting! Made with love in Bali" width="100%"/>
+<img src="footer.svg" alt="Thanks for visiting! Made with love in Bali" width="100%"/>
 
 </div>
