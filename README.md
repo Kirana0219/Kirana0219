@@ -166,6 +166,14 @@ Open for collaboration, internships, and learning together! 💜
 
 <br/><br/>
 
+
+## 🐍 My GitHub Contributions
+
+![GitHub Snake Light](https://raw.githubusercontent.com/Kirana0219/Kirana0219/output/github-snake.svg#gh-light-mode-only)
+
+![GitHub Snake Dark](https://raw.githubusercontent.com/Kirana0219/Kirana0219/output/github-snake-dark.svg#gh-dark-mode-only)
+
+
 <img src="assets/footer.svg" alt="Thanks for visiting! Made with love in Bali" width="100%"/>
 
 </div>
