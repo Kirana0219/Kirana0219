@@ -71,40 +71,6 @@ languages: Indonesian (Native) · English (Intermediate)
 
 `User Persona` · `User Journey Mapping` · `Wireframing` · `Usability Testing` · `Information Architecture` · `Data Cleaning` · `Data Visualization` · `Scientific Writing` · `Mixed Methods Research`
 
-<details>
-<summary>✦ <b>Full skill map</b></summary>
-
-<br/>
-
-| 🎨 UI/UX Design | 📊 Data Analytics | 🔬 Research | 💜 Soft Skills |
-| :-- | :-- | :-- | :-- |
-| Figma | Power BI & SQL | Scientific Writing | Critical Thinking |
-| UI Design & UX Research | Data Cleaning | Research Analysis | Leadership |
-| User Persona | Data Visualization | Mixed Methods Research | Communication |
-| User Journey Mapping | Data Interpretation | | Teamwork |
-| Wireframing | | | |
-| Usability Testing | | | |
-| Information Architecture | | | |
-
-</details>
-
-<img src="h-projects.svg" alt="Featured Projects" width="100%"/>
-
-<div align="center">
-
-<a href="https://github.com/Kirana0219/PPB2026_Kelompok02_Kiyutbin"><img src="project-1.svg" width="400" alt="Kiyutbin"/></a>
-<a href="https://github.com/Kirana0219/venmart"><img src="project-2.svg" width="400" alt="Venmart"/></a>
-
-<a href="https://github.com/Kirana0219/rn-cat-cafe"><img src="project-3.svg" width="400" alt="Cat Cafe"/></a>
-<a href="https://github.com/Kirana0219/Kiyuti-Bookstore-Project-UAS"><img src="project-4.svg" width="400" alt="Kiyuti Bookstore"/></a>
-
-<a href="https://github.com/Kirana0219/creativa-web"><img src="project-5.svg" width="400" alt="Creativa Web"/></a>
-<a href="https://github.com/Kirana0219/140_TO-DO-LIST"><img src="project-6.svg" width="400" alt="To-Do List"/></a>
-
-<sub>Most of these are academic coursework projects.</sub>
-
-</div>
-
 <img src="h-stats.svg" alt="GitHub Stats" width="100%"/>
 
 <div align="center">
